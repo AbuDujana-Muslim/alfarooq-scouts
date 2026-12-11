@@ -319,7 +319,7 @@
 
       <div class="form-group">
         <label for="grade">الصف الدراسي <span class="required">*</span></label>
-        <input type="text" id="grade" name="grade" placeholder="مثال: السابع / العاشر" required />
+        <input type="text" id="grade" name="grade" placeholder="مثال: الرابع / السابع" required />
       </div>
 
       <div class="form-group">
@@ -329,26 +329,36 @@
 
       <div class="form-group">
         <label for="guardianWhatsapp">رقم واتساب ولي الأمر <span class="required">*</span></label>
-        <input type="tel" id="guardianWhatsapp" name="guardianWhatsapp" dir="ltr" placeholder="09XXXXXXXX" required />
+        <input type="tel" id="guardianWhatsapp" name="whatsapp" dir="ltr" placeholder="09XXXXXXXX" required />
       </div>
 
       <div class="form-group">
         <label>هل سبق لك الانتساب لأفواج كشفية أخرى؟ <span class="required">*</span></label>
         <div class="radio-group">
           <div class="radio-option">
-            <input type="radio" id="otherNo" name="otherGroups" value="لا" checked />
+            <input type="radio" id="otherNo" name="prevScout" value="لا" checked />
             <label for="otherNo" class="radio-label">لا</label>
           </div>
           <div class="radio-option">
-            <input type="radio" id="otherYes" name="otherGroups" value="نعم" />
+            <input type="radio" id="otherYes" name="prevScout" value="نعم" />
             <label for="otherYes" class="radio-label">نعم</label>
           </div>
         </div>
 
         <div id="otherGroupNameWrap" class="hidden-field">
           <label for="otherGroupName">اسم الفوج السابق</label>
-          <input type="text" id="otherGroupName" name="otherGroupName" placeholder="اكتب اسم الفوج الكشفي" />
+          <input type="text" id="otherGroupName" name="prevGroupName" placeholder="اكتب اسم الفوج الكشفي" />
         </div>
+      </div>
+
+      <div class="form-group">
+        <label for="mosqueName">اسم الجامع المسجّل فيه (إن وجد)</label>
+        <input type="text" id="mosqueName" name="mosqueName" placeholder="اكتب اسم الجامع أو اتركه فارغاً" />
+      </div>
+
+      <div class="form-group">
+        <label for="quranAmount">مقدار حفظ القرآن الكريم تقريباً</label>
+        <input type="text" id="quranAmount" name="quranAmount" placeholder="مثال: جزء عمّ، 3 أجزاء، لا يوجد..." />
       </div>
 
       <div class="form-group">
